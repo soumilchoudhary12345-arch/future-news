@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future News — palette options</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { padding: 2.5rem 2rem 4rem; }
+    .pp-head { max-width: 1280px; margin: 0 auto 2rem; }
+    .pp-head h1 { font-family: var(--font-display); font-size: 1.7rem; margin: 0 0 .4rem; color: var(--moon); }
+    .pp-head p { margin: 0; color: var(--muted); }
+    .pp-grid {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+    .pp {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.6rem 1.7rem 1.8rem;
+      position: relative;
+    }
+    .pp-num {
+      position: absolute;
+      top: 1.1rem;
+      right: 1.2rem;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+    .pp-num b { color: var(--lamp); font-weight: 700; }
+    .pp .hero-kicker { margin-bottom: .8rem; font-size: .78rem; }
+    .pp .hero-title { font-size: 1.75rem; margin-bottom: .7rem; }
+    .pp .hero-dek { font-size: .95rem; margin-bottom: 1.1rem; max-width: none; }
+    .pp .hero-actions { margin-bottom: 1.1rem; }
+    .pp .btn { padding: .6rem 1.1rem; font-size: .88rem; }
+    .pp-tags { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: .9rem; }
+    .pp h3 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 .5rem; }
+    .pp h3 a { text-decoration: none; }
+    .pp h3 a:hover { color: var(--teal); }
+    .pp .byline { margin-top: .5rem; }
+    .pp .brief-line { border-top: 1px solid var(--line); padding-top: .7rem; font-size: .9rem; color: var(--muted); }
+    .pp .brief-line time { color: var(--lamp); font-family: var(--font-display); font-size: .8rem; margin-right: .7rem; }
+    .pp .brief-line strong { color: var(--text); }
+    @media (max-width: 860px) { .pp-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="pp-head">
+    <h1>Future News — font palette options</h1>
+    <p>Same page, six lofi re-inks. Pick a number — apply it with <code>#p1</code> … <code>#p6</code> appended to the site URL. Panel 0 is the current default.</p>
+  </header>
+
+  <div class="pp-grid">
+    <!-- 0: current -->
+    <section class="pp">
+      <span class="pp-num"><b>00</b> — CURRENT</span>
+      <p class="hero-kicker"><span class="signal-dot"></span> Issue 47 — Thursday dispatch</p>
+      <h1 class="hero-title">Innovation, one path forward.</h1>
+      <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Read today's lead</a>
+        <a class="btn btn-ghost" href="#">Get the morning wire</a>
+      </div>
+      <div class="pp-tags">
+        <span class="cat cat-energy">Energy</span>
+        <span class="cat cat-space">Space</span>
+        <span class="cat cat-machines">Machines</span>
+        <span class="cat cat-bio">Bio</span>
+      </div>
+      <h3><a href="#">Solid-state cells leave the lab</a></h3>
+      <p class="byline">By A. Reyes · 12 min read</p>
+      <p class="brief-line"><time>06:12</time><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December.</p>
+    </section>
+
+    <!-- 1 -->
+    <section class="pp" data-palette="1">
+      <span class="pp-num"><b>01</b> — VHS SUNSET</span>
+      <p class="hero-kicker"><span class="signal-dot"></span> Issue 47 — Thursday dispatch</p>
+      <h1 class="hero-title">Innovation, one path forward.</h1>
+      <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Read today's lead</a>
+        <a class="btn btn-ghost" href="#">Get the morning wire</a>
+      </div>
+      <div class="pp-tags">
+        <span class="cat cat-energy">Energy</span>
+        <span class="cat cat-space">Space</span>
+        <span class="cat cat-machines">Machines</span>
+        <span class="cat cat-bio">Bio</span>
+      </div>
+      <h3><a href="#">Solid-state cells leave the lab</a></h3>
+      <p class="byline">By A. Reyes · 12 min read</p>
+      <p class="brief-line"><time>06:12</time><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December.</p>
+    </section>
+
+    <!-- 2 -->
+    <section class="pp" data-palette="2">
+      <span class="pp-num"><b>02</b> — DUSTY CASSETTE</span>
+      <p class="hero-kicker"><span class="signal-dot"></span> Issue 47 — Thursday dispatch</p>
+      <h1 class="hero-title">Innovation, one path forward.</h1>
+      <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Read today's lead</a>
+        <a class="btn btn-ghost" href="#">Get the morning wire</a>
+      </div>
+      <div class="pp-tags">
+        <span class="cat cat-energy">Energy</span>
+        <span class="cat cat-space">Space</span>
+        <span class="cat cat-machines">Machines</span>
+        <span class="cat cat-bio">Bio</span>
+      </div>
+      <h3><a href="#">Solid-state cells leave the lab</a></h3>
+      <p class="byline">By A. Reyes · 12 min read</p>
+      <p class="brief-line"><time>06:12</time><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December.</p>
+    </section>
+
+    <!-- 3 -->
+    <section class="pp" data-palette="3">
+      <span class="pp-num"><b>03</b> — RAINY WINDOW</span>
+      <p class="hero-kicker"><span class="signal-dot"></span> Issue 47 — Thursday dispatch</p>
+      <h1 class="hero-title">Innovation, one path forward.</h1>
+      <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Read today's lead</a>
+        <a class="btn btn-ghost" href="#">Get the morning wire</a>
+      </div>
+      <div class="pp-tags">
+        <span class="cat cat-energy">Energy</span>
+        <span class="cat cat-space">Space</span>
+        <span class="cat cat-machines">Machines</span>
+        <span class="cat cat-bio">Bio</span>
+      </div>
+      <h3><a href="#">Solid-state cells leave the lab</a></h3>
+      <p class="byline">By A. Reyes · 12 min read</p>
+      <p class="brief-line"><time>06:12</time><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December.</p>
+    </section>
+
+    <!-- 4 -->
+    <section class="pp" data-palette="4">
+      <span class="pp-num"><b>04</b> — SEPIA RADIO</span>
+      <p class="hero-kicker"><span class="signal-dot"></span> Issue 47 — Thursday dispatch</p>
+      <h1 class="hero-title">Innovation, one path forward.</h1>
+      <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Read today's lead</a>
+        <a class="btn btn-ghost" href="#">Get the morning wire</a>
+      </div>
+      <div class="pp-tags">
+        <span class="cat cat-energy">Energy</span>
+        <span class="cat cat-space">Space</span>
+        <span class="cat cat-machines">Machines</span>
+        <span class="cat cat-bio">Bio</span>
+      </div>
+      <h3><a href="#">Solid-state cells leave the lab</a></h3>
+      <p class="byline">By A. Reyes · 12 min read</p>
+      <p class="brief-line"><time>06:12</time><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December.</p>
+    </section>
+
+    <!-- 5 -->
+    <section class="pp" data-palette="5">
+      <span class="pp-num"><b>05</b> — SAGE STATIC</span>
+      <p class="hero-kicker"><span class="signal-dot"></span> Issue 47 — Thursday dispatch</p>
+      <h1 class="hero-title">Innovation, one path forward.</h1>
+      <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Read today's lead</a>
+        <a class="btn btn-ghost" href="#">Get the morning wire</a>
+      </div>
+      <div class="pp-tags">
+        <span class="cat cat-energy">Energy</span>
+        <span class="cat cat-space">Space</span>
+        <span class="cat cat-machines">Machines</span>
+        <span class="cat cat-bio">Bio</span>
+      </div>
+      <h3><a href="#">Solid-state cells leave the lab</a></h3>
+      <p class="byline">By A. Reyes · 12 min read</p>
+      <p class="brief-line"><time>06:12</time><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December.</p>
+    </section>
+
+    <!-- 6 -->
+    <section class="pp" data-palette="6">
+      <span class="pp-num"><b>06</b> — LAVENDER HAZE</span>
+      <p class="hero-kicker"><span class="signal-dot"></span> Issue 47 — Thursday dispatch</p>
+      <h1 class="hero-title">Innovation, one path forward.</h1>
+      <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Read today's lead</a>
+        <a class="btn btn-ghost" href="#">Get the morning wire</a>
+      </div>
+      <div class="pp-tags">
+        <span class="cat cat-energy">Energy</span>
+        <span class="cat cat-space">Space</span>
+        <span class="cat cat-machines">Machines</span>
+        <span class="cat cat-bio">Bio</span>
+      </div>
+      <h3><a href="#">Solid-state cells leave the lab</a></h3>
+      <p class="byline">By A. Reyes · 12 min read</p>
+      <p class="brief-line"><time>06:12</time><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December.</p>
+    </section>
+  </div>
+</body>
+</html>

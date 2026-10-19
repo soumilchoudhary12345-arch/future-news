@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="6">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future News — Dispatches from the machines building tomorrow</title>
+  <meta name="description" content="Future News covers innovation as it leaves the lab: machines, energy, space, compute, and bio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/" aria-label="Future News home">
+        <span class="wordmark-fn">FN</span>
+        <span class="wordmark-full">Future News</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Sections">
+        <a href="#wire">Wire</a>
+        <a href="#lead">Lead</a>
+        <a href="#stories">Stories</a>
+        <a href="#briefs">Briefs</a>
+        <a href="#signal" class="nav-cta">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO: moonlit forest path (coded from reference image) ============ -->
+    <section class="hero" aria-label="Featured scene">
+      <div class="hero-scene" aria-hidden="true">
+        <img class="hero-img" src="assets/hero.jpg" alt="" />
+        <canvas id="lights-canvas" class="lights-canvas"></canvas>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-kicker"><span class="signal-dot" aria-hidden="true"></span> Issue 47 — Thursday dispatch</p>
+        <h1 class="hero-title">Innovation,<br />one path<br />forward.</h1>
+        <p class="hero-dek">Future News documents the machines, energy, and ideas leaving the lab — written for people who build things.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lead">Read today's lead</a>
+          <a class="btn btn-ghost" href="#signal">Get the morning wire</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WIRE TICKER ================= -->
+    <section id="wire" class="wire" aria-label="Latest headlines ticker">
+      <div class="wire-label">Wire</div>
+      <div class="wire-track-wrap">
+        <div class="wire-track">
+          <div class="wire-group">
+            <span>Fusion pilot records second consecutive net-energy week</span>
+            <span>TSMC starts risk production on 1.4 nm nodes</span>
+            <span>Orbital tanker completes 100th refill in low Earth orbit</span>
+            <span>EU grid operators approve cross-border battery reserve</span>
+            <span>Open-source humanoid ships 10,000th unit</span>
+            <span>Graphene membrane desalination plant opens in Gujarat</span>
+          </div>
+          <div class="wire-group" aria-hidden="true">
+            <span>Fusion pilot records second consecutive net-energy week</span>
+            <span>TSMC starts risk production on 1.4 nm nodes</span>
+            <span>Orbital tanker completes 100th refill in low Earth orbit</span>
+            <span>EU grid operators approve cross-border battery reserve</span>
+            <span>Open-source humanoid ships 10,000th unit</span>
+            <span>Graphene membrane desalination plant opens in Gujarat</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LEAD STORY ================= -->
+    <section id="lead" class="lead">
+      <div class="lead-art" aria-hidden="true">
+        <svg viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" class="lead-svg">
+          <defs>
+            <linearGradient id="leadBg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#241543" />
+              <stop offset="1" stop-color="#150b28" />
+            </linearGradient>
+            <radialGradient id="leadGlow" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#a78bfa" stop-opacity="0.5" />
+              <stop offset="1" stop-color="#a78bfa" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="800" height="520" fill="url(#leadBg)" />
+          <g opacity="0.12" stroke="#c4a3f5" stroke-width="1" fill="none">
+            <path d="M0 40 H800 M0 80 H800 M0 120 H800 M0 160 H800 M0 200 H800 M0 240 H800 M0 280 H800 M0 320 H800 M0 360 H800 M0 400 H800 M0 440 H800 M0 480 H800" />
+            <path d="M40 0 V520 M80 0 V520 M120 0 V520 M160 0 V520 M200 0 V520 M240 0 V520 M280 0 V520 M320 0 V520 M360 0 V520 M400 0 V520 M440 0 V520 M480 0 V520 M520 0 V520 M560 0 V520 M600 0 V520 M640 0 V520 M680 0 V520 M720 0 V520 M760 0 V520" />
+          </g>
+          <circle cx="400" cy="250" r="200" fill="url(#leadGlow)" />
+          <g transform="translate(400 260)">
+            <g transform="translate(-160 -150)">
+              <rect x="0" y="0" width="320" height="300" rx="6" fill="#120b22" stroke="#5a3f8f" stroke-width="2" />
+              <g>
+                <rect x="28" y="28" width="264" height="36" rx="3" fill="#2a1848" />
+                <rect x="28" y="28" width="264" height="8" fill="#3fd6c3" />
+                <rect x="28" y="78" width="264" height="36" rx="3" fill="#2a1848" />
+                <rect x="28" y="78" width="264" height="8" fill="#3fd6c3" />
+                <rect x="28" y="128" width="264" height="36" rx="3" fill="#2a1848" />
+                <rect x="28" y="128" width="264" height="8" fill="#ff9d42" />
+                <rect x="28" y="178" width="264" height="36" rx="3" fill="#2a1848" />
+                <rect x="28" y="178" width="264" height="8" fill="#3fd6c3" />
+                <rect x="28" y="228" width="264" height="36" rx="3" fill="#2a1848" />
+                <rect x="28" y="228" width="264" height="8" fill="#a78bfa" />
+              </g>
+            </g>
+          </g>
+          <text x="48" y="480" fill="#a89bc4" font-family="Space Grotesk, sans-serif" font-size="18" letter-spacing="3">CELL STACK — PILOT LINE B</text>
+        </svg>
+      </div>
+      <div class="lead-copy">
+        <p class="cat cat-energy">Energy</p>
+        <h2 class="lead-headline"><a href="#">Solid-state cells leave the lab: 400-mile packs enter pilot lines in three countries</a></h2>
+        <p class="lead-dek">Ceramic electrolyte stacks that once filled a glovebox now run on automotive conveyors. The first production cells clear 480 Wh/kg — and the factories building them are already taking orders for 2028.</p>
+        <p class="byline">By A. Reyes · 12 min read</p>
+      </div>
+    </section>
+
+    <!-- ================= STORIES GRID ================= -->
+    <section id="stories" class="stories">
+      <div class="section-head">
+        <h2>Today's stories</h2>
+        <p class="section-note">Six dispatches, filed overnight.</p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story">
+          <div class="story-thumb" aria-hidden="true">
+            <svg viewBox="0 0 400 240"><rect width="400" height="240" fill="#150b28"/><circle cx="320" cy="60" r="36" fill="none" stroke="#3fd6c3" stroke-width="3"/><circle cx="320" cy="60" r="8" fill="#e9d5ff"/><path d="M40 190 L200 100 L360 170" stroke="#5a3f8f" stroke-width="2" fill="none"/><rect x="180" y="88" width="40" height="24" rx="3" fill="#a78bfa"/><rect x="150" y="92" width="24" height="14" fill="#2a1848"/><rect x="228" y="92" width="24" height="14" fill="#2a1848"/></svg>
+          </div>
+          <p class="cat cat-space">Space</p>
+          <h3><a href="#">Orbital factories ship their first commercial drug batch back to Earth</a></h3>
+          <p class="story-dek">Microgravity protein crystals returned on this morning's capsule — purer than anything ground-side pharma can grow.</p>
+          <p class="byline">By M. Okafor · 6 min</p>
+        </article>
+
+        <article class="story">
+          <div class="story-thumb" aria-hidden="true">
+            <svg viewBox="0 0 400 240"><rect width="400" height="240" fill="#120b22"/><rect x="160" y="40" width="80" height="60" rx="8" fill="#2a1848" stroke="#a78bfa" stroke-width="2"/><circle cx="185" cy="68" r="7" fill="#ff9d42"/><circle cx="215" cy="68" r="7" fill="#ff9d42"/><rect x="175" y="108" width="50" height="70" rx="6" fill="#3d2566"/><rect x="140" y="112" width="28" height="12" rx="4" fill="#a78bfa"/><rect x="232" y="112" width="28" height="12" rx="4" fill="#a78bfa"/><rect x="180" y="184" width="16" height="36" fill="#241543"/><rect x="204" y="184" width="16" height="36" fill="#241543"/></svg>
+          </div>
+          <p class="cat cat-machines">Machines</p>
+          <h3><a href="#">Humanoid pilots clear 1,000 hours on a live EV line without a stoppage</a></h3>
+          <p class="story-dek">The battery-swap cell ran untouched for six weeks. Operators started treating it like another tool on the bench.</p>
+          <p class="byline">By J. Lindqvist · 8 min</p>
+        </article>
+
+        <article class="story">
+          <div class="story-thumb" aria-hidden="true">
+            <svg viewBox="0 0 400 240"><rect width="400" height="240" fill="#0f0720"/><rect x="120" y="60" width="160" height="120" rx="8" fill="#1f1238" stroke="#5a3f8f" stroke-width="2"/><rect x="160" y="100" width="80" height="40" rx="4" fill="#2a1848" stroke="#3fd6c3" stroke-width="2"/><g stroke="#5a3f8f" stroke-width="2"><path d="M140 60 V40 M180 60 V40 M220 60 V40 M260 60 V40 M140 180 V200 M180 180 V200 M220 180 V200 M260 180 V200 M120 90 H100 M120 130 H100 M120 170 H100 M280 90 H300 M280 130 H300 M280 170 H300"/></g></svg>
+          </div>
+          <p class="cat cat-compute">Compute</p>
+          <h3><a href="#">1.4 nm risk production starts — high-NA EUV yields surprise the skeptics</a></h3>
+          <p class="story-dek">First-pass yields landed above internal targets. Phone silicon on the new node ships next autumn.</p>
+          <p class="byline">By S. Chandra · 5 min</p>
+        </article>
+
+        <article class="story">
+          <div class="story-thumb" aria-hidden="true">
+            <svg viewBox="0 0 400 240"><rect width="400" height="240" fill="#120b22"/><g stroke="#a78bfa" stroke-width="3" fill="none"><path d="M170 30 C 230 70, 230 110, 170 150 C 110 190, 110 210, 170 230"/><path d="M230 30 C 170 70, 170 110, 230 150 C 290 190, 290 210, 230 230"/></g><g stroke="#3fd6c3" stroke-width="2"><path d="M182 55 H218 M175 90 H225 M175 130 H225 M182 170 H218 M190 205 H210"/></g></svg>
+          </div>
+          <p class="cat cat-bio">Bio</p>
+          <h3><a href="#">Programmable enzymes clear first human trial for rare metabolic disease</a></h3>
+          <p class="story-dek">Twelve patients, one infusion, enzyme activity restored for six months and counting.</p>
+          <p class="byline">By L. Haddad · 7 min</p>
+        </article>
+
+        <article class="story">
+          <div class="story-thumb" aria-hidden="true">
+            <svg viewBox="0 0 400 240"><rect width="400" height="240" fill="#0d1f1e"/><g fill="#1a4a45"><rect x="60" y="120" width="50" height="90" rx="4"/><rect x="130" y="90" width="50" height="120" rx="4"/><rect x="200" y="140" width="50" height="70" rx="4"/><rect x="270" y="70" width="50" height="140" rx="4"/></g><path d="M60 210 L350 210" stroke="#2bb8a4" stroke-width="3"/><circle cx="300" cy="40" r="18" fill="#ff9d42" opacity="0.9"/></svg>
+          </div>
+          <p class="cat cat-climate">Climate</p>
+          <h3><a href="#">Grid-scale iron-air batteries beat lithium on cost for the first time</a></h3>
+          <p class="story-dek">Rust, reversed. The Michigan installation stores 100 MWh at half the $/kWh of last year's best pack.</p>
+          <p class="byline">By R. Vance · 6 min</p>
+        </article>
+
+        <article class="story">
+          <div class="story-thumb" aria-hidden="true">
+            <svg viewBox="0 0 400 240"><rect width="400" height="240" fill="#150b28"/><path d="M60 160 C 80 130, 140 120, 200 118 C 260 116, 310 130, 340 155 L 340 170 L 60 170 Z" fill="#3d2566"/><circle cx="120" cy="172" r="22" fill="#0f0720" stroke="#a78bfa" stroke-width="4"/><circle cx="290" cy="172" r="22" fill="#0f0720" stroke="#a78bfa" stroke-width="4"/><rect x="170" y="96" width="70" height="26" rx="4" fill="#3fd6c3" opacity="0.9"/></svg>
+          </div>
+          <p class="cat cat-auto">Autos</p>
+          <h3><a href="#">Solid-state sedans hit 1,200 km certified range on the WLTP cycle</a></h3>
+          <p class="story-dek">Certification labs just confirmed what the pack logs hinted at all spring. Deliveries start in March.</p>
+          <p class="byline">By K. Tanaka · 4 min</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= BRIEFS ================= -->
+    <section id="briefs" class="briefs">
+      <div class="section-head">
+        <h2>On the wire</h2>
+        <p class="section-note">Short items, still worth your time.</p>
+      </div>
+      <ol class="brief-list">
+        <li>
+          <time>06:12</time>
+          <p><strong>India's second moon lander passes cryo static fire.</strong> Launch window opens December 3 from Sriharikota.</p>
+        </li>
+        <li>
+          <time>05:48</time>
+          <p><strong>Open-weight reasoning model matches frontier benchmarks.</strong> Weights, data recipe, and eval harness all published.</p>
+        </li>
+        <li>
+          <time>04:30</time>
+          <p><strong>Affordable heat-pump retrofits hit 1 million homes in the EU.</strong> Installer workforce doubled in eighteen months.</p>
+        </li>
+        <li>
+          <time>03:15</time>
+          <p><strong>Autonomous cargo corridor opens between Rotterdam and Duisburg.</strong> Zero human interventions in the first 2,000 km.</p>
+        </li>
+        <li>
+          <time>01:52</time>
+          <p><strong>Lab-grown coral fragments survive a full bleaching summer on the reef.</strong> Survival rate: 71 percent.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= SIGNAL / SUBSCRIBE ================= -->
+    <section id="signal" class="signal">
+      <div class="signal-inner">
+        <div class="signal-copy">
+          <h2>The morning wire</h2>
+          <p>One email, 6 a.m. IST. The five stories that actually moved a field — no recycled press releases.</p>
+        </div>
+        <form class="signal-form" action="#" method="post">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@workshop.dev" required autocomplete="email" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="wordmark-fn">FN</span>
+        <p>Future News documents innovation as it ships. Independent, reader-funded, allergic to hype.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>Sections</h4>
+          <a href="#stories">Machines</a>
+          <a href="#stories">Energy</a>
+          <a href="#stories">Space</a>
+          <a href="#stories">Compute</a>
+        </div>
+        <div>
+          <h4>Newsroom</h4>
+          <a href="#">About</a>
+          <a href="#">Masthead</a>
+          <a href="#">Pitch a story</a>
+          <a href="#">Corrections</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© <span id="year">2026</span> Future News</span>
+      <span>Lit by a single lamp</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
